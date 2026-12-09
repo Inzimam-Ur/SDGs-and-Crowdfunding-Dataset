@@ -34,6 +34,6 @@ Regression models examine the relationship between SDG-related campaign content 
 
 ## 7. Regression Results
 
-The PDF contains regression tables for the main analysis and robustness checks.
+The Word file contains regression tables for the main analysis and robustness checks.
 
-**Folder:** [Regression Results](https://github.com/Inzimam-Ur/SDGs-and-Crowdfunding-Dataset/tree/main/Regression%20Results) | [View Regression Results (PDF)](Regression%20Results/Regression%20Results.pdf) 
+**Folder:** [Regression Results](https://github.com/Inzimam-Ur/SDGs-and-Crowdfunding-Dataset/tree/main/Regression%20Results) | [View Regression Results (Word)](Regression%20Results/Individual_Regression_Tables_N109413_v8.docx) 
